@@ -1,0 +1,44 @@
+# Virtual Environment
+.venv/
+.env
+
+# Python Cache Files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# VS Code / Cursor Settings
+.vscode/
+
+# DuckDB
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp
+
+# HTML
+*.html
+*.htm
+*.xhtml
+
+# PyTorch Lightning Logs
+lightning_logs/
+**/lightning_logs/
+events.out.tfevents.*
+
+
+# Projekt-Root-Ordner ignorieren
+/data/
+/routes/
+/data_europa_h3_6/
+/data_asia_h3_6/
+/data_asia_h3_7/
+/fc_NHITS_cross_validation/
+/fc_NHITS_cross_validation_old/
